@@ -32,8 +32,11 @@ Controller {
 }
 比如访问 Store/Browse?id=?1, action就可以获取该参数。
 
+***
 Views: [ViewBag, ViewData[""] ]
+dynamic values cannot be passed in as parameters to extension methods. The C# compiler must know the real type of
+every parameter at compile time in order for it to choose the correct extension method.
+--
 code will always fail: @Html.TextBox("name", ViewBag.Name). To work around this, either use ViewData["Name"] or cast the value to a specifi c type: (string) ViewBag.Name.
-
 
 
