@@ -40,4 +40,7 @@ every parameter at compile time in order for it to choose the correct extension 
 
 code will always fail: @Html.TextBox("name", ViewBag.Name). To work around this, either use ViewData["Name"] or cast the value to a specifi c type: (string) ViewBag.Name.
 
+IntelliSense?
+
+Controller 与 view 结合，通过 在controller action里处理数据，通过viewbag或者viewdata传送
 
