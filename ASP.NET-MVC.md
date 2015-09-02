@@ -44,3 +44,4 @@ IntelliSense?
 
 Controller 与 view 结合，通过 在controller action里处理数据，通过viewbag或者viewdata传送
 
+MVCMUSIC
