@@ -6,3 +6,17 @@ http://www.asp.net/mvc/overview/older-versions/getting-started-with-aspnet-mvc4/
 
 设计ASP.NET MVC的目的就是来创建网站: 平台设计目标就是相应浏览器请求，返回HTML。
 Router: 路由， ASP.NET WEB API， 将URL映射到控制器操作。
+模型绑定和验证，
+过滤器
+Scaffolding 基架 “基架”是指为数据库中的每个表自动生成网页的动态数据元素。 
+单元测试, 免费版visual studio 可能得独立下载NUnit, MbUnit, xUnit插件。用于测试controller?
+
+https://msdn.microsoft.com/zh-cn/library/ee377606(v=vs.100).aspx
+
+ASP.NET MVC 依赖 conventions.
+Convention over configuration is a software design paradigm which seeks to decrease the number of decisions that developers need to make, gaining simplicity, and not necessarily losing flexibility.
+The phrase essentially means a developer only needs to specify unconventional aspects of the application. 即只需要配置与应用中不符约定的部分。
+
+
+
+
