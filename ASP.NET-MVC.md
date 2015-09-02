@@ -18,5 +18,22 @@ Convention over configuration is a software design paradigm which seeks to decre
 The phrase essentially means a developer only needs to specify unconventional aspects of the application. 即只需要配置与应用中不符约定的部分。
 
 
+***
+
+Controllers.
+响应浏览器的HTTP请求，返回信息到浏览器。
+定义：
+Controllers within the MVC pattern are responsible for responding to user input, often making changes to the model in response to user input.
+Views input data -> controller -> output data -> Views rendering HTML
+
+Controller {
+  Index() // 决定网站主页的访问响应内容。
+  Browse(int id) // controller action, 参数通过HTTP GET 从URL获取.
+}
+比如访问 Store/Browse?id=?1, action就可以获取该参数。
+
+Views: [ViewBag, ViewData[""] ]
+code will always fail: @Html.TextBox("name", ViewBag.Name). To work around this, either use ViewData["Name"] or cast the value to a specifi c type: (string) ViewBag.Name.
+
 
 
